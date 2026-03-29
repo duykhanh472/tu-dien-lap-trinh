@@ -1,0 +1,2 @@
+Dùng tệp CSS ngoài (External CSS) trong HTML: <link rel="stylesheet" href="style.css" />
+Thêm image background cho một element: background-image: url('')

@@ -1,0 +1,5 @@
+Chọn toàn bộ Item có cùng Class: const items = document.querySelectorAll(".item");
+Thêm EventListener: item.addEventListener("click", () => { });
+Thêm vào item đó một Class khác: item.classList.add("active");
+Xóa class nào đó từ một item: item.classList.remove("active");
+Array + forEach + Arrow Function: arr.forEach(i => { console.log(i) });

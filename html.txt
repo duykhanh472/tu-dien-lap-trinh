@@ -1,0 +1,1 @@
+Thêm JS vào HTML: Để ở cuối phần <body></body> đoạn này - <script src="script.js"></script>
